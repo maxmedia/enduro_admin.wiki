@@ -3,6 +3,7 @@
 * **[[Home]]**
 * **[[Git Setup]]**
 * **[[Support Branching]]**
+* **[[Branch Additions]]**
 
 ### MaxMedia Enduro
 
