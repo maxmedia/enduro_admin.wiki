@@ -31,4 +31,4 @@
         git commit -m 'Use maxmedia Enduro fork'
         git push
 
-7. Apply needed [[Brand Additions]] and push.
+7. Apply needed [[Branch Additions]] and push.
