@@ -1,4 +1,4 @@
-### MaxMedia Enduro Admin
+[[Home]]  
 [[Git Setup]]  
 [[Support Branching]]
 
