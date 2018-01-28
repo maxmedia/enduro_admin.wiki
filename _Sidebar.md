@@ -1,1 +1,3 @@
-[NPM Linking (MaxMedia Enduro Wiki)](https://github.com/maxmedia/Enduro/wiki/NPM-Linking)
+# MaxMedia Enduro Wiki
+
+[NPM Linking](https://github.com/maxmedia/Enduro/wiki/NPM-Linking)
