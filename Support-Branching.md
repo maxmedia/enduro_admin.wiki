@@ -30,3 +30,5 @@
         git add package.json package-lock.json
         git commit -m 'Use maxmedia Enduro fork'
         git push
+
+7. Apply needed [[Brand Additions]] and push.
